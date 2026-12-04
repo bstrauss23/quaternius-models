@@ -3,8 +3,8 @@
 Instructions for AI coding agents (Claude, Cursor, Codex, etc.) using this repo's 3D models in Three.js projects.
 
 ## What's here
-- 360 CC0 low-poly GLB models by Quaternius, converted for Three.js.
-- Folders: `characters/animated-men/`, `characters/animated-women/`, `city/`, `nature/`, `home-interior/`.
+- 388 CC0 low-poly GLB models by Quaternius, converted for Three.js.
+- Folders: `characters/animated-men/`, `characters/animated-women/`, `characters/background-posed-humans/`, `city/`, `nature/`, `home-interior/`.
 - **The parts list is [`MODELS.md`](MODELS.md)**, which has every file path, size in meters, and animation names. `models.json` is the same data, machine-readable.
 - Only use paths listed in `MODELS.md`. Never guess or invent file names.
 
@@ -12,16 +12,17 @@ Instructions for AI coding agents (Claude, Cursor, Codex, etc.) using this repo'
 - Load with `GLTFLoader` from `three/addons/loaders/GLTFLoader.js`.
 - 1 unit = 1 meter, +Y up.
 - `city/` and `nature/` use retro 256px textures with NEAREST filtering (NES look). Keep it that way.
-- For multiple copies of a skinned character, use `SkeletonUtils.clone()`, not `.clone()`.
+- For multiple copies of a skinned character (animated men/women), use `SkeletonUtils.clone()`, not `.clone()`.
+- `characters/background-posed-humans/` are static posed meshes (no skin, no clips). `scene.clone()` is fine; do not use `SkeletonUtils` on them.
 - Character animations play through `AnimationMixer`, using the exact clip names in `MODELS.md`.
 
 ## Hosting: primary and fallback URLs
-Always pin to a tag (`v1`), never `main`.
+Always pin to a tag (`v2`), never `main`.
 
 | Role | Base URL |
 |---|---|
-| Primary (CDN) | `https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v1/` |
-| Fallback | `https://raw.githubusercontent.com/bstrauss23/quaternius-models/v1/` |
+| Primary (CDN) | `https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v2/` |
+| Fallback | `https://raw.githubusercontent.com/bstrauss23/quaternius-models/v2/` |
 
 Both send `Access-Control-Allow-Origin: *`, so browsers can load them cross-origin.
 
@@ -35,8 +36,8 @@ This repo (~67 MB) is over jsDelivr's 50 MB GitHub package limit. Most requests 
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 const BASES = [
-  'https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v1/',
-  'https://raw.githubusercontent.com/bstrauss23/quaternius-models/v1/',
+  'https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v2/',
+  'https://raw.githubusercontent.com/bstrauss23/quaternius-models/v2/',
 ];
 const loader = new GLTFLoader();
 const cache = new Map();
@@ -71,7 +72,7 @@ Notes:
 - Permanent fix, if ever needed: split the models into repos under 50 MB each so jsDelivr serves them fully.
 
 ## Don'ts
-- Don't hotlink `main`. Always use `v1` or a newer tag.
+- Don't hotlink `main`. Always use `v2` or a newer tag.
 - Don't modify or re-export the GLBs in consuming projects. Load them as-is.
 - Don't use models that aren't listed in `MODELS.md`.
 

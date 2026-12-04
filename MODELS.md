@@ -1,16 +1,16 @@
-# Quaternius models catalog (v1)
+# Quaternius models catalog (v2)
 
-Catalog of the CC0 low-poly models in [`bstrauss23/quaternius-models`](https://github.com/bstrauss23/quaternius-models) at tag **`v1`** (commit `d98d976`), for an AI coding assistant building Three.js scenes. **Only use paths listed here. Never invent file names.**
+Catalog of the CC0 low-poly models in [`bstrauss23/quaternius-models`](https://github.com/bstrauss23/quaternius-models) at tag **`v2`**, for an AI coding assistant building Three.js scenes. **Only use paths listed here. Never invent file names.** Tag `v2` contains everything from `v1` plus `characters/background-posed-humans/`.
 
 ## Base URL, license, and rules
 
 **Base URL:**
 
 ```
-https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v1/
+https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v2/
 ```
 
-Full file URL = base URL + path from the tables (for example `https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v1/home-interior/Bed_King.glb`).
+Full file URL = base URL + path from the tables (for example `https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v2/home-interior/Bed_King.glb`).
 
 **License:** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) models by [Quaternius](https://quaternius.com/). Credit is optional: *Models by Quaternius (CC0)*.
 
@@ -19,11 +19,11 @@ Full file URL = base URL + path from the tables (for example `https://cdn.jsdeli
 - Load with `GLTFLoader` from `three/addons/loaders/GLTFLoader.js`. Do not use the legacy `three/examples/jsm/` path unless the project already does.
 - **1 unit = 1 meter, +Y up.** Place feet / bases on y = 0 unless a note says otherwise.
 - Use **only** the paths in this file. Do not guess names (`Door_10`, `Male_Hoodie`, `Pine_6`, etc. do not exist). `Door_1.glb` exists in both `city/` and `home-interior/` — they are different models; use the path from the folder you mean.
-- The repo is over jsDelivr’s 50 MB package cap. Individual files usually return 200 with `access-control-allow-origin: *` and a valid `glTF` file. If a request returns **403** (“Package size exceeded the configured limit of 50 MB”), retry once, or fall back to `https://raw.githubusercontent.com/bstrauss23/quaternius-models/v1/<path>` (also CORS `*`). GitHub Pages is not enabled for this repo.
-- **Characters are skinned.** When placing more than one, clone with `SkeletonUtils.clone(gltf.scene)` from `three/addons/utils/SkeletonUtils.js` — not `scene.clone()`. Play clips with `AnimationMixer` on that clone; clip names are listed once per pack below (there is no roll clip). Call `mixer.update(deltaSeconds)` every frame.
+- The repo is over jsDelivr’s 50 MB package cap. Individual files usually return 200 with `access-control-allow-origin: *` and a valid `glTF` file. If a request returns **403** (“Package size exceeded the configured limit of 50 MB”), retry once, or fall back to `https://raw.githubusercontent.com/bstrauss23/quaternius-models/v2/<path>` (also CORS `*`). GitHub Pages is not enabled for this repo.
+- **Animated men and women are skinned.** When placing more than one of those, clone with `SkeletonUtils.clone(gltf.scene)` from `three/addons/utils/SkeletonUtils.js` — not `scene.clone()`. Play clips with `AnimationMixer` on that clone; clip names are listed once per pack below (there is no roll clip). Call `mixer.update(deltaSeconds)` every frame. **Background posed humans are static unskinned meshes** (no clips): `scene.clone()` is fine, and `SkeletonUtils` is not needed.
 - **City** and **nature** in this tag are the **retro** packs: textures max 256 px, **NEAREST** samplers, WebP. Do not override samplers to LINEAR if you want the pixelated look. Geometry is unchanged from the full-res packs (full-res city/nature were not uploaded).
 - **City decals** (and some sidewalk stripes) are flat (Y thickness 0) and sit around **y = −0.13**. They are road markings, not walls.
-- **Home-interior** models are flat-colored (no image textures). Characters are also solid material colors.
+- **Home-interior** models are flat-colored (no image textures). Character packs (animated men/women and background posed humans) are also solid material colors.
 - **NES-style look:** render at a low internal resolution (for example 320×180 or 256×224) and upscale to the canvas with a nearest-neighbor / pixelated filter (`magFilter` / `minFilter` = `THREE.NearestFilter` on the render target). Prefer `MeshLambertMaterial` or `mesh.material.flatShading = true`. Keep camera movement on a pixel grid if you want crunchy motion. City and nature retro textures already use NEAREST.
 
 ```js
@@ -31,7 +31,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { SkeletonUtils } from 'three/addons/utils/SkeletonUtils.js';
 
-const BASE = 'https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v1';
+const BASE = 'https://cdn.jsdelivr.net/gh/bstrauss23/quaternius-models@v2';
 const loader = new GLTFLoader();
 
 loader.load(`${BASE}/characters/animated-men/Male_Casual.glb`, (gltf) => {
@@ -79,6 +79,47 @@ Solid-color skinned characters, scaled to **1.80 m** tall. `Smooth_*` is the sam
 | `characters/animated-women/Smooth_Female_Casual.glb` | 0.62 × 1.8 × 0.318 | smoother mesh; same rig and clips |
 | `characters/animated-women/Smooth_Female_Dress.glb` | 0.617 × 1.8 × 0.446 | smoother mesh; same rig and clips |
 | `characters/animated-women/Smooth_Female_TankTop.glb` | 0.616 × 1.8 × 0.316 | smoother mesh; same rig and clips |
+
+## `characters/background-posed-humans/` — Background Posed Humans (28 models)
+
+Solid-color **static posed figures** (August 2018 pack). **Not skinned and not animated** — no armature, no clips. `scene.clone()` is fine; do **not** use `SkeletonUtils` here.
+
+A uniform per-gender scale was baked so the standing pose of each gender is **1.80 m** tall (+Y). Waving poses are taller because of a raised arm; sitting and picking-up poses are shorter. The 8 hairstyles are separate hair meshes at the origin (same scale factor as that gender, not independently scaled to 1.80 m) — place them on a head yourself.
+
+Official names kept, including `Woman_Standing_Waving.glb`. Subfolders: `Female/poses/`, `Female/hairstyles/`, `Male/poses/`, `Male/hairstyles/`. Flat colors, no image textures.
+
+Dimensions are the world-space bounding box, W × H × D in meters.
+
+| Path | W × H × D (m) | Notes |
+|---|---|---|
+| `characters/background-posed-humans/Female/poses/Female_LookingUp.glb` | 0.664 × 1.746 × 0.518 | static posed mesh; solid colors; looking up |
+| `characters/background-posed-humans/Female/poses/Female_PickingUp.glb` | 0.525 × 1.099 × 1.015 | static posed mesh; solid colors; crouched / reaching down |
+| `characters/background-posed-humans/Female/poses/Female_Running.glb` | 0.407 × 1.799 × 1.003 | static posed mesh; solid colors; mid-run |
+| `characters/background-posed-humans/Female/poses/Female_Sitting.glb` | 0.495 × 1.444 × 0.685 | static posed mesh; solid colors; seated |
+| `characters/background-posed-humans/Female/poses/Female_Sitting_Cheering.glb` | 0.523 × 1.587 × 0.714 | static posed mesh; solid colors; seated, arms up |
+| `characters/background-posed-humans/Female/poses/Female_Standing.glb` | 0.493 × 1.8 × 0.34 | static posed mesh; solid colors; standing (~1.80 m) |
+| `characters/background-posed-humans/Female/poses/Female_Standing_CoveringEyes.glb` | 0.496 × 1.832 × 0.458 | static posed mesh; solid colors; standing, hands at eyes |
+| `characters/background-posed-humans/Female/poses/Female_Standing_Hips.glb` | 0.701 × 1.811 × 0.339 | static posed mesh; solid colors; standing, hands on hips |
+| `characters/background-posed-humans/Female/poses/Female_Walking.glb` | 0.515 × 1.803 × 0.658 | static posed mesh; solid colors; mid-stride |
+| `characters/background-posed-humans/Female/poses/Woman_Standing_Waving.glb` | 0.516 × 2.046 × 0.342 | static posed mesh; solid colors; standing, one arm raised (taller than 1.80 m because of the wave); official name kept |
+| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_1.glb` | 0.254 × 0.309 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_2.glb` | 0.3 × 0.403 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_3.glb` | 0.254 × 0.255 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_4.glb` | 0.254 × 0.371 × 0.383 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Male/poses/Male_LookingUp.glb` | 0.933 × 1.731 × 0.556 | static posed mesh; solid colors; looking up |
+| `characters/background-posed-humans/Male/poses/Male_PickingUp.glb` | 0.747 × 1.092 × 1.013 | static posed mesh; solid colors; crouched / reaching down |
+| `characters/background-posed-humans/Male/poses/Male_Running.glb` | 0.571 × 1.806 × 1.04 | static posed mesh; solid colors; mid-run |
+| `characters/background-posed-humans/Male/poses/Male_Sitting.glb` | 0.588 × 1.456 × 0.668 | static posed mesh; solid colors; seated |
+| `characters/background-posed-humans/Male/poses/Male_Sitting_Cheering.glb` | 0.68 × 1.696 × 0.745 | static posed mesh; solid colors; seated, arms up |
+| `characters/background-posed-humans/Male/poses/Male_Standing.glb` | 0.582 × 1.8 × 0.325 | static posed mesh; solid colors; standing (~1.80 m) |
+| `characters/background-posed-humans/Male/poses/Male_Standing_CoveringEyes.glb` | 0.676 × 1.81 × 0.436 | static posed mesh; solid colors; standing, hands at eyes |
+| `characters/background-posed-humans/Male/poses/Male_Standing_Hips.glb` | 0.932 × 1.794 × 0.339 | static posed mesh; solid colors; standing, hands on hips |
+| `characters/background-posed-humans/Male/poses/Male_Standing_Waving.glb` | 0.735 × 2.099 × 0.367 | static posed mesh; solid colors; standing, one arm raised (taller than 1.80 m because of the wave) |
+| `characters/background-posed-humans/Male/poses/Male_Walking.glb` | 0.572 × 1.805 × 0.685 | static posed mesh; solid colors; mid-stride |
+| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_1.glb` | 0.236 × 0.291 × 0.24 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_2.glb` | 0.236 × 0.246 × 0.269 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_3.glb` | 0.244 × 0.296 × 0.281 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_4.glb` | 0.237 × 0.191 × 0.274 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
 
 ## `city/` — Downtown City MegaKit, **retro** (153 models)
 
@@ -465,6 +506,6 @@ The **256 px / NEAREST / WebP** Standard (free) nature pack (68 of 116 models), 
 - Openings: `home-interior/Door_1.glb` … `Door_9.glb` are ~0.87 × 2.09 × 0.21; `Door_Double.glb` is ~1.74 m wide. `Window_*` are wall-thin (~0.06–0.07 m). Curtains are ~2.17 m tall.
 - Sleeping: `Bed_King.glb` ~1.53 × 0.61 × 1.98, `Bed_Single.glb` ~0.99 × 0.68 × 1.97, `Bed_Bunk.glb` ~1.52 m tall. Pair with `NightStand_1`–`3` (~0.41–0.47 m tall).
 - Living: `Chair_1`–`4` ~0.84–0.88 m tall, `Couch_*` (~1 m tall, large ~2.74 m wide), `Table_RoundLarge.glb` ~1.86 × 0.56 × 0.97, `Bookshelf.glb` ~2.22 m tall, `Fireplace.glb`, `Houseplant_1`–`8`, `Light_*`.
-- Kitchen / bath: `Kitchen_*` base cabinets ~0.78–0.81 m, `Kitchen_Fridge.glb` ~1.65 m; bathroom tub, shower (~1.77 m), sink, toilets, washer. Sit furniture on y = 0; keep a ~0.8–0.9 m walkway. Characters in this catalog are 1.80 m and will fit these doorways.
+- Kitchen / bath: `Kitchen_*` base cabinets ~0.78–0.81 m, `Kitchen_Fridge.glb` ~1.65 m; bathroom tub, shower (~1.77 m), sink, toilets, washer. Sit furniture on y = 0; keep a ~0.8–0.9 m walkway. Standing characters in this catalog are 1.80 m and will fit these doorways (posed waving figures are taller because of a raised arm).
 
 A machine-readable copy of every model (path, folder, `size_m` as `[w, h, d]`, `animations`) is in `models.json` next to this file.
