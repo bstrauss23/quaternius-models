@@ -4,7 +4,7 @@ Instructions for AI coding agents (Claude, Cursor, Codex, etc.) using this repo'
 
 ## What's here
 - 388 CC0 low-poly GLB models by Quaternius, converted for Three.js.
-- Folders: `characters/animated-men/`, `characters/animated-women/`, `characters/background-posed-humans/`, `city/`, `nature/`, `home-interior/`.
+- Folders: `background-humans/` (28 static posed figures + hairstyles), `characters/animated-men/` (8), `characters/animated-women/` (8), `city/` (153 retro, including the complete `Building_*` models), `nature/` (68 retro), `home-interior/` (123). There is no `buildings/` folder; posed humans are at the repo root as `background-humans/`, not under `characters/`.
 - **The parts list is [`MODELS.md`](MODELS.md)**, which has every file path, size in meters, and animation names. `models.json` is the same data, machine-readable.
 - Only use paths listed in `MODELS.md`. Never guess or invent file names.
 
@@ -13,7 +13,7 @@ Instructions for AI coding agents (Claude, Cursor, Codex, etc.) using this repo'
 - 1 unit = 1 meter, +Y up.
 - `city/` and `nature/` use retro 256px textures with NEAREST filtering (NES look). Keep it that way.
 - For multiple copies of a skinned character (animated men/women), use `SkeletonUtils.clone()`, not `.clone()`.
-- `characters/background-posed-humans/` are static posed meshes (no skin, no clips). `scene.clone()` is fine; do not use `SkeletonUtils` on them.
+- `background-humans/` are static posed meshes (no skin, no clips). `scene.clone()` is fine; do not use `SkeletonUtils` on them.
 - Character animations play through `AnimationMixer`, using the exact clip names in `MODELS.md`.
 
 ## Hosting: primary and fallback URLs

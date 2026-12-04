@@ -1,5 +1,285 @@
 [
   {
+    "path": "background-humans/Female/poses/Female_LookingUp.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.6636,
+      1.7464,
+      0.5183
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_PickingUp.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5246,
+      1.099,
+      1.0154
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Running.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.4068,
+      1.7986,
+      1.003
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Sitting.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.4955,
+      1.444,
+      0.6852
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Sitting_Cheering.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5235,
+      1.5865,
+      0.7142
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Standing.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.4929,
+      1.8,
+      0.3401
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Standing_CoveringEyes.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.4964,
+      1.8319,
+      0.4575
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Standing_Hips.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.7009,
+      1.8108,
+      0.339
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Female_Walking.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5148,
+      1.8028,
+      0.6578
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/poses/Woman_Standing_Waving.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5165,
+      2.0459,
+      0.3422
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/hairstyles/Female_Hairstyle_1.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.2544,
+      0.3087,
+      0.2716
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/hairstyles/Female_Hairstyle_2.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.3002,
+      0.4028,
+      0.2716
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/hairstyles/Female_Hairstyle_3.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.2544,
+      0.2545,
+      0.2716
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Female/hairstyles/Female_Hairstyle_4.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.2544,
+      0.3708,
+      0.3827
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_LookingUp.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.9329,
+      1.7312,
+      0.5558
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_PickingUp.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.7468,
+      1.0924,
+      1.0127
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Running.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5706,
+      1.8062,
+      1.0404
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Sitting.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5883,
+      1.4559,
+      0.6683
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Sitting_Cheering.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.6796,
+      1.6963,
+      0.745
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Standing.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5822,
+      1.8,
+      0.3252
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Standing_CoveringEyes.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.6756,
+      1.8102,
+      0.4358
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Standing_Hips.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.9319,
+      1.7945,
+      0.3386
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Standing_Waving.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.7354,
+      2.0988,
+      0.3673
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/poses/Male_Walking.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.5717,
+      1.8051,
+      0.6854
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/hairstyles/Male_Hairstyle_1.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.2361,
+      0.2914,
+      0.2404
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/hairstyles/Male_Hairstyle_2.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.2361,
+      0.2464,
+      0.2687
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/hairstyles/Male_Hairstyle_3.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.2444,
+      0.2964,
+      0.2811
+    ],
+    "animations": []
+  },
+  {
+    "path": "background-humans/Male/hairstyles/Male_Hairstyle_4.glb",
+    "folder": "background-humans",
+    "size_m": [
+      0.237,
+      0.1909,
+      0.2736
+    ],
+    "animations": []
+  },
+  {
     "path": "characters/animated-men/Male_Casual.glb",
     "folder": "characters",
     "size_m": [
@@ -350,286 +630,6 @@
       "Female_SwordSlash",
       "Female_Walk"
     ]
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_LookingUp.glb",
-    "folder": "characters",
-    "size_m": [
-      0.6636,
-      1.7464,
-      0.5183
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_PickingUp.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5246,
-      1.099,
-      1.0154
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Running.glb",
-    "folder": "characters",
-    "size_m": [
-      0.4068,
-      1.7986,
-      1.003
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Sitting.glb",
-    "folder": "characters",
-    "size_m": [
-      0.4955,
-      1.444,
-      0.6852
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Sitting_Cheering.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5235,
-      1.5865,
-      0.7142
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Standing.glb",
-    "folder": "characters",
-    "size_m": [
-      0.4929,
-      1.8,
-      0.3401
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Standing_CoveringEyes.glb",
-    "folder": "characters",
-    "size_m": [
-      0.4964,
-      1.8319,
-      0.4575
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Standing_Hips.glb",
-    "folder": "characters",
-    "size_m": [
-      0.7009,
-      1.8108,
-      0.339
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Female_Walking.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5148,
-      1.8028,
-      0.6578
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/poses/Woman_Standing_Waving.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5165,
-      2.0459,
-      0.3422
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_1.glb",
-    "folder": "characters",
-    "size_m": [
-      0.2544,
-      0.3087,
-      0.2716
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_2.glb",
-    "folder": "characters",
-    "size_m": [
-      0.3002,
-      0.4028,
-      0.2716
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_3.glb",
-    "folder": "characters",
-    "size_m": [
-      0.2544,
-      0.2545,
-      0.2716
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_4.glb",
-    "folder": "characters",
-    "size_m": [
-      0.2544,
-      0.3708,
-      0.3827
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_LookingUp.glb",
-    "folder": "characters",
-    "size_m": [
-      0.9329,
-      1.7312,
-      0.5558
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_PickingUp.glb",
-    "folder": "characters",
-    "size_m": [
-      0.7468,
-      1.0924,
-      1.0127
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Running.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5706,
-      1.8062,
-      1.0404
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Sitting.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5883,
-      1.4559,
-      0.6683
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Sitting_Cheering.glb",
-    "folder": "characters",
-    "size_m": [
-      0.6796,
-      1.6963,
-      0.745
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Standing.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5822,
-      1.8,
-      0.3252
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Standing_CoveringEyes.glb",
-    "folder": "characters",
-    "size_m": [
-      0.6756,
-      1.8102,
-      0.4358
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Standing_Hips.glb",
-    "folder": "characters",
-    "size_m": [
-      0.9319,
-      1.7945,
-      0.3386
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Standing_Waving.glb",
-    "folder": "characters",
-    "size_m": [
-      0.7354,
-      2.0988,
-      0.3673
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/poses/Male_Walking.glb",
-    "folder": "characters",
-    "size_m": [
-      0.5717,
-      1.8051,
-      0.6854
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_1.glb",
-    "folder": "characters",
-    "size_m": [
-      0.2361,
-      0.2914,
-      0.2404
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_2.glb",
-    "folder": "characters",
-    "size_m": [
-      0.2361,
-      0.2464,
-      0.2687
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_3.glb",
-    "folder": "characters",
-    "size_m": [
-      0.2444,
-      0.2964,
-      0.2811
-    ],
-    "animations": []
-  },
-  {
-    "path": "characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_4.glb",
-    "folder": "characters",
-    "size_m": [
-      0.237,
-      0.1909,
-      0.2736
-    ],
-    "animations": []
   },
   {
     "path": "city/Brick_90Angle_L.glb",

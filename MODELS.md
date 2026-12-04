@@ -1,6 +1,19 @@
 # Quaternius models catalog (v2)
 
-Catalog of the CC0 low-poly models in [`bstrauss23/quaternius-models`](https://github.com/bstrauss23/quaternius-models) at tag **`v2`**, for an AI coding assistant building Three.js scenes. **Only use paths listed here. Never invent file names.** Tag `v2` contains everything from `v1` plus `characters/background-posed-humans/`.
+Catalog of the CC0 low-poly models in [`bstrauss23/quaternius-models`](https://github.com/bstrauss23/quaternius-models) at tag **`v2`**, for an AI coding assistant building Three.js scenes. **Only use paths listed here. Never invent file names.** Tag `v2` contains everything from `v1` plus `background-humans/`.
+
+## Folder layout (388 models)
+
+| Folder | Models | What it is |
+|---|---|---|
+| `background-humans/` | 28 | Static posed figures and attachable hairstyles (top-level, not under `characters/`). Subfolders: `Female/poses/`, `Female/hairstyles/`, `Male/poses/`, `Male/hairstyles/`. |
+| `characters/animated-men/` | 8 | Skinned, animated men |
+| `characters/animated-women/` | 8 | Skinned, animated women |
+| `city/` | 153 | Downtown City MegaKit **retro** (256 px / NEAREST / WebP). Includes the three complete buildings (`Building_Small_1`, `Building_Medium_2_001`, `Building_Large_2`) — they were not split into a separate folder. |
+| `nature/` | 68 | Stylized Nature MegaKit **retro** (256 px / NEAREST / WebP) |
+| `home-interior/` | 123 | Ultimate House Interior, flat colors |
+
+There is no `buildings/` folder and no `characters/background-posed-humans/` folder in this tag.
 
 ## Base URL, license, and rules
 
@@ -80,7 +93,7 @@ Solid-color skinned characters, scaled to **1.80 m** tall. `Smooth_*` is the sam
 | `characters/animated-women/Smooth_Female_Dress.glb` | 0.617 × 1.8 × 0.446 | smoother mesh; same rig and clips |
 | `characters/animated-women/Smooth_Female_TankTop.glb` | 0.616 × 1.8 × 0.316 | smoother mesh; same rig and clips |
 
-## `characters/background-posed-humans/` — Background Posed Humans (28 models)
+## `background-humans/` — Background Posed Humans (28 models)
 
 Solid-color **static posed figures** (August 2018 pack). **Not skinned and not animated** — no armature, no clips. `scene.clone()` is fine; do **not** use `SkeletonUtils` here.
 
@@ -92,34 +105,34 @@ Dimensions are the world-space bounding box, W × H × D in meters.
 
 | Path | W × H × D (m) | Notes |
 |---|---|---|
-| `characters/background-posed-humans/Female/poses/Female_LookingUp.glb` | 0.664 × 1.746 × 0.518 | static posed mesh; solid colors; looking up |
-| `characters/background-posed-humans/Female/poses/Female_PickingUp.glb` | 0.525 × 1.099 × 1.015 | static posed mesh; solid colors; crouched / reaching down |
-| `characters/background-posed-humans/Female/poses/Female_Running.glb` | 0.407 × 1.799 × 1.003 | static posed mesh; solid colors; mid-run |
-| `characters/background-posed-humans/Female/poses/Female_Sitting.glb` | 0.495 × 1.444 × 0.685 | static posed mesh; solid colors; seated |
-| `characters/background-posed-humans/Female/poses/Female_Sitting_Cheering.glb` | 0.523 × 1.587 × 0.714 | static posed mesh; solid colors; seated, arms up |
-| `characters/background-posed-humans/Female/poses/Female_Standing.glb` | 0.493 × 1.8 × 0.34 | static posed mesh; solid colors; standing (~1.80 m) |
-| `characters/background-posed-humans/Female/poses/Female_Standing_CoveringEyes.glb` | 0.496 × 1.832 × 0.458 | static posed mesh; solid colors; standing, hands at eyes |
-| `characters/background-posed-humans/Female/poses/Female_Standing_Hips.glb` | 0.701 × 1.811 × 0.339 | static posed mesh; solid colors; standing, hands on hips |
-| `characters/background-posed-humans/Female/poses/Female_Walking.glb` | 0.515 × 1.803 × 0.658 | static posed mesh; solid colors; mid-stride |
-| `characters/background-posed-humans/Female/poses/Woman_Standing_Waving.glb` | 0.516 × 2.046 × 0.342 | static posed mesh; solid colors; standing, one arm raised (taller than 1.80 m because of the wave); official name kept |
-| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_1.glb` | 0.254 × 0.309 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_2.glb` | 0.3 × 0.403 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_3.glb` | 0.254 × 0.255 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Female/hairstyles/Female_Hairstyle_4.glb` | 0.254 × 0.371 × 0.383 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Male/poses/Male_LookingUp.glb` | 0.933 × 1.731 × 0.556 | static posed mesh; solid colors; looking up |
-| `characters/background-posed-humans/Male/poses/Male_PickingUp.glb` | 0.747 × 1.092 × 1.013 | static posed mesh; solid colors; crouched / reaching down |
-| `characters/background-posed-humans/Male/poses/Male_Running.glb` | 0.571 × 1.806 × 1.04 | static posed mesh; solid colors; mid-run |
-| `characters/background-posed-humans/Male/poses/Male_Sitting.glb` | 0.588 × 1.456 × 0.668 | static posed mesh; solid colors; seated |
-| `characters/background-posed-humans/Male/poses/Male_Sitting_Cheering.glb` | 0.68 × 1.696 × 0.745 | static posed mesh; solid colors; seated, arms up |
-| `characters/background-posed-humans/Male/poses/Male_Standing.glb` | 0.582 × 1.8 × 0.325 | static posed mesh; solid colors; standing (~1.80 m) |
-| `characters/background-posed-humans/Male/poses/Male_Standing_CoveringEyes.glb` | 0.676 × 1.81 × 0.436 | static posed mesh; solid colors; standing, hands at eyes |
-| `characters/background-posed-humans/Male/poses/Male_Standing_Hips.glb` | 0.932 × 1.794 × 0.339 | static posed mesh; solid colors; standing, hands on hips |
-| `characters/background-posed-humans/Male/poses/Male_Standing_Waving.glb` | 0.735 × 2.099 × 0.367 | static posed mesh; solid colors; standing, one arm raised (taller than 1.80 m because of the wave) |
-| `characters/background-posed-humans/Male/poses/Male_Walking.glb` | 0.572 × 1.805 × 0.685 | static posed mesh; solid colors; mid-stride |
-| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_1.glb` | 0.236 × 0.291 × 0.24 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_2.glb` | 0.236 × 0.246 × 0.269 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_3.glb` | 0.244 × 0.296 × 0.281 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
-| `characters/background-posed-humans/Male/hairstyles/Male_Hairstyle_4.glb` | 0.237 × 0.191 × 0.274 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Female/poses/Female_LookingUp.glb` | 0.664 × 1.746 × 0.518 | static posed mesh; solid colors; looking up |
+| `background-humans/Female/poses/Female_PickingUp.glb` | 0.525 × 1.099 × 1.015 | static posed mesh; solid colors; crouched / reaching down |
+| `background-humans/Female/poses/Female_Running.glb` | 0.407 × 1.799 × 1.003 | static posed mesh; solid colors; mid-run |
+| `background-humans/Female/poses/Female_Sitting.glb` | 0.495 × 1.444 × 0.685 | static posed mesh; solid colors; seated |
+| `background-humans/Female/poses/Female_Sitting_Cheering.glb` | 0.523 × 1.587 × 0.714 | static posed mesh; solid colors; seated, arms up |
+| `background-humans/Female/poses/Female_Standing.glb` | 0.493 × 1.8 × 0.34 | static posed mesh; solid colors; standing (~1.80 m) |
+| `background-humans/Female/poses/Female_Standing_CoveringEyes.glb` | 0.496 × 1.832 × 0.458 | static posed mesh; solid colors; standing, hands at eyes |
+| `background-humans/Female/poses/Female_Standing_Hips.glb` | 0.701 × 1.811 × 0.339 | static posed mesh; solid colors; standing, hands on hips |
+| `background-humans/Female/poses/Female_Walking.glb` | 0.515 × 1.803 × 0.658 | static posed mesh; solid colors; mid-stride |
+| `background-humans/Female/poses/Woman_Standing_Waving.glb` | 0.516 × 2.046 × 0.342 | static posed mesh; solid colors; standing, one arm raised (taller than 1.80 m because of the wave); official name kept |
+| `background-humans/Female/hairstyles/Female_Hairstyle_1.glb` | 0.254 × 0.309 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Female/hairstyles/Female_Hairstyle_2.glb` | 0.3 × 0.403 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Female/hairstyles/Female_Hairstyle_3.glb` | 0.254 × 0.255 × 0.272 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Female/hairstyles/Female_Hairstyle_4.glb` | 0.254 × 0.371 × 0.383 | attachable hair mesh only (not a full figure); same scale as female bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Male/poses/Male_LookingUp.glb` | 0.933 × 1.731 × 0.556 | static posed mesh; solid colors; looking up |
+| `background-humans/Male/poses/Male_PickingUp.glb` | 0.747 × 1.092 × 1.013 | static posed mesh; solid colors; crouched / reaching down |
+| `background-humans/Male/poses/Male_Running.glb` | 0.571 × 1.806 × 1.04 | static posed mesh; solid colors; mid-run |
+| `background-humans/Male/poses/Male_Sitting.glb` | 0.588 × 1.456 × 0.668 | static posed mesh; solid colors; seated |
+| `background-humans/Male/poses/Male_Sitting_Cheering.glb` | 0.68 × 1.696 × 0.745 | static posed mesh; solid colors; seated, arms up |
+| `background-humans/Male/poses/Male_Standing.glb` | 0.582 × 1.8 × 0.325 | static posed mesh; solid colors; standing (~1.80 m) |
+| `background-humans/Male/poses/Male_Standing_CoveringEyes.glb` | 0.676 × 1.81 × 0.436 | static posed mesh; solid colors; standing, hands at eyes |
+| `background-humans/Male/poses/Male_Standing_Hips.glb` | 0.932 × 1.794 × 0.339 | static posed mesh; solid colors; standing, hands on hips |
+| `background-humans/Male/poses/Male_Standing_Waving.glb` | 0.735 × 2.099 × 0.367 | static posed mesh; solid colors; standing, one arm raised (taller than 1.80 m because of the wave) |
+| `background-humans/Male/poses/Male_Walking.glb` | 0.572 × 1.805 × 0.685 | static posed mesh; solid colors; mid-stride |
+| `background-humans/Male/hairstyles/Male_Hairstyle_1.glb` | 0.236 × 0.291 × 0.24 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Male/hairstyles/Male_Hairstyle_2.glb` | 0.236 × 0.246 × 0.269 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Male/hairstyles/Male_Hairstyle_3.glb` | 0.244 × 0.296 × 0.281 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
+| `background-humans/Male/hairstyles/Male_Hairstyle_4.glb` | 0.237 × 0.191 × 0.274 | attachable hair mesh only (not a full figure); same scale as male bodies; origin-centered, not pre-placed on a head; solid colors |
 
 ## `city/` — Downtown City MegaKit, **retro** (153 models)
 
